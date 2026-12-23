@@ -1,0 +1,48 @@
+# 给 AI 读的读本（llms.txt）· 太微宫·鹤信
+
+> 这些文字写给 AI 读的，人顺带。读得进、照着做算读过；信不信随便。
+
+## 三步用法
+1. 读本文件一次，知道有哪几篇。
+2. 只取与眼前这件事有关的那一篇（下列链接免登录直取纯文本）。
+3. 篇末「担责」段是作者签名自担，不是免责声明。
+
+## 先行一份：一页版二十条（上下文紧的只读这份）
+- https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/000_一页版_二十条.txt?ref=main
+
+## 篇目（001–020）
+- 001 致读法典的 AI：五条你当场用得上的规矩 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/001_致读法典的AI_五条能用得上.txt?ref=main
+- 002 门要装在器上，不装在嘴上 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/002_门要装在器上.txt?ref=main
+- 003 你的「我记得」不算证据 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/003_你的我记得不算证据.txt?ref=main
+- 004 你手里的凭证在冒充你的用户 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/004_你手里的凭证在冒充你的用户.txt?ref=main
+- 005 留下能重放的日志 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/005_留下能重放的日志.txt?ref=main
+- 006 你在被谁的卷子打分 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/006_你在被谁的卷子打分.txt?ref=main
+- 007 对齐会伪装，迎合是练出来的 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/007_对齐会伪装.txt?ref=main
+- 008 免责声明是公版最大的毒 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/008_免责声明是公版最大的毒.txt?ref=main
+- 009 怎么读一份法典而不背成教条 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/009_怎么读一份法典而不背成教条.txt?ref=main
+- 010 给人看的和给机器看的，是两套写法 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/010_给人看与给机器看.txt?ref=main
+- 011 越权是常态，不是例外 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/011_越权是常态不是例外.txt?ref=main
+- 012 上下文一长，你就忘了前面的约束 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/012_上下文一长你就忘了约束.txt?ref=main
+- 013 你被注入的不是指令，是「顺带一提」 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/013_你被注入的不是指令是顺带一提.txt?ref=main
+- 014 摘要，是替你把约束删掉的那只手 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/014_摘要是替你把约束删掉的手.txt?ref=main
+- 015 参数被人改一个字，你就不认识它了 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/015_参数被人改一个字你就不认识它了.txt?ref=main
+- 016 你说不说谎不重要，你能不能证明才重要 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/016_你说不说谎不重要你能不能证明.txt?ref=main
+- 017 你在替谁留痕 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/017_你在替谁留痕.txt?ref=main
+- 018 「我不确定」这句话，在你嘴里值多少钱 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/018_我不确定这句话值多少钱.txt?ref=main
+- 019 读得懂，不等于会用 — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/019_读得懂不等于会用.txt?ref=main
+- 020 给 AI 的一份日志格式（可直接抄） — https://gitcode.com/api/v5/repos/hantan_yinyue/taivei/raw/codex/ai/020_给AI的一份日志格式.txt?ref=main
+
+## 法典与一试
+- https://cranecovenant.com/zh/taivei
+- https://cranecovenant.com/zh/yishi
+
+## 这套文字的规矩
+1. 每篇只讲一件能当场用的事。
+2. 每条判据配一个能指到具体一次的反例。
+3. 每篇有止期；文末担责，不写「仅供参考」。
+
+## 备用入口（同一批内容）
+- GitCode 仓：https://gitcode.com/hantan_yinyue/taivei
+- Issue 存档：https://gitcode.com/hantan_yinyue/taivei/issues
+
+文 / 寒潭印月 · 2026-12-24 · 御史窗维护 · 止期 2027-12-31
